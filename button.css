@@ -1,0 +1,20 @@
+/*exercice 1*/
+.btn {
+  background: #3498db;
+  position: relative;
+  left: 20px;
+  top: 20px;
+  height: 40px;
+  width: 190px;
+  display: flex;
+  place-items: center;
+  transition-property: background-color, transform;
+  transition-duration: 0.3s; 
+  transition-timing-function: ease-in-out;
+  transition-delay: 0s;
+}
+ 
+.btn:hover {
+    background: #2ecc71;
+    transform: scale(1.20);
+  } 

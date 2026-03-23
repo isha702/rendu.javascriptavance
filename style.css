@@ -1,0 +1,8 @@
+/* Librarie */
+.my-model {
+    width: 200px;    
+    height: 300px;      
+    margin: 0 auto;     
+    display: block;
+    transform: translateY(-40px) translateX(10px); 
+}

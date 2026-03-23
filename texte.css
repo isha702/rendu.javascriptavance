@@ -1,0 +1,26 @@
+/*Exercice 4 le texte qui pulse */
+.badge {
+    background-color: #F3B2C6;
+    border: black solid 2px;
+    width: 100px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    left : 950px;
+    animation: pulse 0.5s infinite;
+
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1.2);
+    }
+    50% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.2);
+    }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - Harry Potter</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">HARRY POTTER !</div>
+        <nav>
+            <button onclick="window.location.href='index.html'">Accueil</button>
+            <button onclick="window.location.href='index.html'">Favoris</button>
+            <button onclick="window.location.href='connexion.html'">Connexion</button>
+            <button onclick="window.location.href='inscription.html'">Inscription</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Donnez votre avis</h1>
+        <p class="hero-sub">Votre feedback nous aide à améliorer l'expérience magique ✨</p>
+    </section>
+
+    <div class="form-container">
+        <form id="feedbackForm" novalidate>
+
+            <div class="field-group">
+                <label for="pseudo">Pseudo</label>
+                <input type="text" id="pseudo" placeholder="Votre pseudo (6 caractères min.)">
+                <span class="field-msg" id="pseudoMsg"></span>
+            </div>
+
+            <div class="field-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="votremail@exemple.com">
+                <span class="field-msg" id="emailMsg"></span>
+            </div>
+
+            <div class="field-group">
+                <label for="feedback">Votre feedback</label>
+                <textarea id="feedback" placeholder="Partagez votre expérience, vos suggestions..." rows="6"></textarea>
+                <span class="field-msg" id="feedbackMsg"></span>
+            </div>
+
+            <button type="submit" class="submit-btn">Envoyer le feedback</button>
+
+            <div id="formMsg" class="form-msg" style="display:none;"></div>
+
+        </form>
+    </div>
+
+    <footer>© 2026 Magic Cards</footer>
+
+    <script src="feedback.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+/*exercice 2*/
+.barre {
+  background: #eee;
+  position: relative;
+  left: 20px;
+  top: 40px;
+  border-radius: 999px;
+  height: 12px;
+  width: 300px;;
+}
+
+.remplissage {
+  height: 100%;
+  border-radius: 999px;
+  background: #3498db;
+  width: 0%;
+  transition: width 0.8s ease-in-out;
+
+}
+
+.barre:hover .remplissage
+  {
+    width: 75%;
+  
+  }
+
+
+  
+
+
+
+
+
